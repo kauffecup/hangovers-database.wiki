@@ -9,6 +9,7 @@
 * type (handwritten original, copy of handwritten, copy of electronic, electronic)
 * Concert
 * alternate name
+* CDs On
 * Syllables?
 * PDF (link to file)
 * Finale (link to file)
